@@ -15,6 +15,7 @@ The project contains three files:
 * **Blink.v**   - This file is the main Verilog file, which contains the code for our project. This is the only file you should edit / modify.
 
 To open your project with Quartus Prime, open the Blink.qpf file.
+
 In order to program your Kiwi development board, the project has to be compiled.
 
 ![](https://github.com/OmriRaz/Kiwi-Project-Samples/blob/main/WikiData/Compile.png)
