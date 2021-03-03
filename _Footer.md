@@ -10,7 +10,7 @@ First of all, you need to download the [Blink Project](https://github.com/OmriRa
 
 
 The project contains three files:
-* **Blink.qpf** - This file is the main project file. To open your project, open the .qpf file.* 
+* **Blink.qpf** - This file is the main project file. To open your project, open the .qpf file.
 * **Blink.qsf** - This file contains important project settings, such as pin assignments and voltage levels. 
 * **Blink.v**   - This file is the main Verilog file, which contains the code for our project. This is the only file you should edit / modify.
 
