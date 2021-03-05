@@ -1,6 +1,4 @@
 
-***
-
 One of the most common projects for beginners, is the Blink project.  
 It's the "Hello World!" of electronics.  
 The blink project can help with understanding clocks, I/Os and a lot more.
