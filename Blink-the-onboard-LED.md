@@ -1,4 +1,3 @@
-# **Blinking the onboard LED**
 
 ***
 
