@@ -74,8 +74,10 @@ assign LED[0] = state;  //Assign the first LED's state to the state register
 
 And thats it! you can now compile the code and [program](https://github.com/OmriRaz/Kiwi-Project-Samples/wiki/Permanently-program-your-design) your Kiwi.
 
-The complete code and project files can be found [here](https://github.com/OmriRaz/Kiwi-Project-Samples/tree/main/Blink)
+The complete code and project files can be found [here](https://github.com/OmriRaz/Kiwi-Project-Samples/tree/main/Blink).
 
+
+Complete code:
 ```verilog
 /*
 	Blinking LED
