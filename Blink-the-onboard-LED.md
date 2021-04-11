@@ -47,8 +47,8 @@ Inside of the module, we need to define the inputs and outputs for our projects.
 In this case, the inputs and outputs were defined using the [uLab System Builder](https://github.com/OmriRaz/uLab-system-builder) for the Kiwi
 
 This projects requires only two definitions of I/Os:  
-1. CLK_50: This input provides the 50MHz clock signal we need for the project.    
-2. LED: These outputs are connected to the 8x Onboard LEDs of the Kiwi.  
+1. `CLK_50`: This input provides the 50MHz clock signal we need for the project.    
+2. `LED`: These outputs are connected to the 8x Onboard LEDs of the Kiwi.  
 
 After we've defined the inputs and outputs, we need to create the clock divider (If we want a 1Hz Clock, we need to divide the input clock by 50,000,000).  
 We can divide the clock by counting to 50,000,000.  
