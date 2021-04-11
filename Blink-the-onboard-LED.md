@@ -15,8 +15,14 @@ The blink project can help with understanding clocks, I/Os and a lot more.
 All of the files for the Blink project can be downloaded from [here](https://github.com/OmriRaz/Kiwi-Project-Samples/tree/main/Blink),   
 or generated using the [μLab Kiwi project generator](https://github.com/OmriRaz/uLab-system-builder).  
 
-If this is your first time playing with FPGAs, we recommend downloading the full code, documentation and other files from the [Blink project](https://github.com/OmriRaz/Kiwi-Project-Samples/tree/main/Blink)'s page. 
+If this is your first time playing with FPGAs, we recommend downloading the full code, documentation and other files from the [Blink project](https://github.com/OmriRaz/Kiwi-Project-Samples/tree/main/Blink)'s page.  
 
+The project contains three files:  
+ *  **Blink.qpf** - This file is the main project file. To open your project, open the .qpf file. 
+ *  **Blink.qsf** - This file contains important project settings, such as pin assignments and voltage levels. 
+ *  **Blink.v** - This file is the main Verilog file, which contains the code for our project. This is the only file you should edit / modify. 
+ 
+To open your project with Quartus Prime, open the Blink.qpf file.  
 
 ***
 
@@ -80,8 +86,10 @@ The complete code and project files can be found [here](https://github.com/OmriR
 Complete code:
 ```verilog
 /*
-	Blinking LED
-	This code turns an onboard LED on for one second, then off for one second infinitely
+	Blinking LED  
+
+	This code turns an onboard LED on for one second, then off for one second infinitely  
+
 	Written for the μLab Kiwi development board, by Omri Raz, on the 14th of February, 2021.
 */
 
