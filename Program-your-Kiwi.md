@@ -1,4 +1,4 @@
-# **Permanently program your design on the Kiwi's FPGA**
+# **Program your design on the Kiwi's FPGA**
 
 Want to permanently program your board, so your design doesn't get erased after every power-off?
 
