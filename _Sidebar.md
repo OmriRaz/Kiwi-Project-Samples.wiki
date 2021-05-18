@@ -1,15 +1,14 @@
-# Getting Started
-### [Getting Started](Getting Started)	 
+# Getting Started	 
 
- [Get started with Quartus Prime](Get started with Quartus Prime)
+ [Getting started with Quartus Prime](https://github.com/OmriRaz/Kiwi-Project-Samples/wiki/Get-started-with-Quartus-Prime)
 
- [Program your Kiwi](Program your Kiwi)	
+ [Program your Kiwi](https://github.com/OmriRaz/Kiwi-Project-Samples/wiki/Program-your-Kiwi)	
 
 
 
 # Project Tutorials	
- [Blink the onboard LED](Blink the onboard LED)
+ [Blink the onboard LED](https://github.com/OmriRaz/Kiwi-Project-Samples/wiki/Blink-the-onboard-LED)
 
- [Using the Kiwi's switches](Using the Kiwi's switches)	
+ [Using the Kiwi's switches](https://github.com/OmriRaz/Kiwi-Project-Samples/wiki/Using-the-Kiwi's-switches)	
 
 #Troubleshooting
