@@ -1,5 +1,5 @@
 # Getting Started
-### [Quick start](Quick-start)	 
+### [Getting Started](Getting Started)	 
 
  [Get started with Quartus Prime](Get started with Quartus Prime)
 
