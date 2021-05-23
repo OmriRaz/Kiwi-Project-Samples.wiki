@@ -24,4 +24,8 @@ In order to do that, Select the MAX10 device family in the `devices` section, an
 The `.qdz` file contains the MAX10 device's settings and information required to develop projects on the MAX10 device family.  
 To add it, open the `Device Installer` (Through the Windows search bar)  
 Select the download folder of the `.qdz` file, and continue.  
-After you have installed the MAX10 device family, you can start using Quartus Prime.
+After you have installed the MAX10 device family, you can open Quartus Prime, start programming, or download an existing project from this [Github repository](https://github.com/OmriRaz/Kiwi-Project-Samples).
+
+
+
+
