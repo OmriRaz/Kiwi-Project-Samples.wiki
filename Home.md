@@ -38,7 +38,7 @@ The Kiwi boards are designed to help students, hobbyists, makers and professiona
 
 ### µLab Kiwi Lite
 
-The Kiwi Lite is just as powerful as the Kiwi, without the ESP32 or other peripherals.
+The Kiwi Lite is just as powerful as the Kiwi, without the ESP32 or other peripherals, but it comes with 3 additional PMOD connectors for more I/Os and external modules for easy development.
 It features: 
 * Altera MAX10 FPGA with 8K LEs (10M08SCU169C8G)
 * Onboard USB Blaster (JTAG Programmer)
