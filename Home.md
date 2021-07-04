@@ -4,7 +4,7 @@ This wiki was written for the sample projects of the µLab Kiwi and Kiwi Lite.
 
 ***
 
-## What's a A Kiwi?
+## What's A Kiwi?
 ### µLab Kiwi
 µLab Kiwi and Kiwi Lite are compact, powerful, smart solutions for learning about and developing FPGAs.   
 Both boards are plug and play and feature everything you need to get started with your first project including tutorials and software.  
